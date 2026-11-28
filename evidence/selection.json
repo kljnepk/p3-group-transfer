@@ -1,0 +1,6172 @@
+{
+  "accepted_layouts": {
+    "arbitrary_safe_group": 143,
+    "dynamic_pairs": 207,
+    "ordinary_pool": 207,
+    "p3": 143,
+    "p3_one_label": 135
+  },
+  "demand": 6,
+  "equal_quantity_to_p3": {
+    "arbitrary_safe_group": 256,
+    "dynamic_pairs": 168,
+    "ordinary_pool": 176,
+    "p3_one_label": 236
+  },
+  "layouts": 256,
+  "rows": [
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 6,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 4,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 3,
+        "p3": 6,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 3,
+        "dynamic_pairs": 3,
+        "ordinary_pool": 3,
+        "p3": 3,
+        "p3_one_label": 3
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 0,
+        "dynamic_pairs": 0,
+        "ordinary_pool": 0,
+        "p3": 0,
+        "p3_one_label": 0
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 6,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 4,
+        "p3": 6,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 4,
+        "dynamic_pairs": 4,
+        "ordinary_pool": 4,
+        "p3": 4,
+        "p3_one_label": 4
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        []
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "Y"
+        ]
+      ]
+    },
+    {
+      "quantity": {
+        "arbitrary_safe_group": 6,
+        "dynamic_pairs": 6,
+        "ordinary_pool": 6,
+        "p3": 6,
+        "p3_one_label": 6
+      },
+      "source": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ],
+      "target": [
+        [
+          "X",
+          "Y"
+        ],
+        [
+          "X",
+          "Y"
+        ]
+      ]
+    }
+  ],
+  "source_capacity_per_port": 3,
+  "sum_planned_units": {
+    "arbitrary_safe_group": 600,
+    "dynamic_pairs": 852,
+    "ordinary_pool": 770,
+    "p3": 600,
+    "p3_one_label": 554
+  },
+  "target_capacity_per_port": 4
+}

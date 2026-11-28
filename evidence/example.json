@@ -1,0 +1,22 @@
+{
+  "admissible_pairs": 16,
+  "distinct_processes": 3,
+  "first_delivery": 7,
+  "initial_available": [
+    12,
+    16
+  ],
+  "initial_groups": [
+    4,
+    4
+  ],
+  "new_target_generation": 2,
+  "private_node_ids_in_coordinator_wire": [],
+  "second_delivery": 2,
+  "second_demand": 4,
+  "source_remaining": 3,
+  "stale_request": "STALE_GENERATION",
+  "target_unique": 9,
+  "terminal_replay_equal": true,
+  "transport": "TCP loopback"
+}

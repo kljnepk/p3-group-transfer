@@ -1,0 +1,216 @@
+{
+  "revision": "R009",
+  "verification": [
+    {
+      "architecture": "x86_64",
+      "legacy_errors": 0,
+      "legacy_failures": 0,
+      "legacy_tests": 40,
+      "new_errors": 0,
+      "new_failures": 0,
+      "new_tests": 25,
+      "os": "Linux",
+      "python": "3.12.14",
+      "sqlite": "3.53.1",
+      "status": "PASS"
+    },
+    {
+      "architecture": "x86_64",
+      "legacy_errors": 0,
+      "legacy_failures": 0,
+      "legacy_tests": 40,
+      "new_errors": 0,
+      "new_failures": 0,
+      "new_tests": 25,
+      "os": "Linux",
+      "python": "3.13.5",
+      "sqlite": "3.46.1",
+      "status": "PASS"
+    }
+  ],
+  "mixed_interpreters": {
+    "admissible_pairs": 16,
+    "distinct_processes": 3,
+    "first_delivery": 7,
+    "initial_available": [
+      12,
+      16
+    ],
+    "initial_groups": [
+      4,
+      4
+    ],
+    "new_target_generation": 2,
+    "private_node_ids_in_coordinator_wire": [],
+    "python_by_role": {
+      "coordinator": "3.12.14",
+      "source": "3.12.14",
+      "target": "3.13.5"
+    },
+    "second_delivery": 2,
+    "second_demand": 4,
+    "source_remaining": 3,
+    "stale_request": "STALE_GENERATION",
+    "target_unique": 9,
+    "terminal_replay_equal": true,
+    "transport": "TCP loopback"
+  },
+  "wide_group_cases": [
+    {
+      "case": "six senders",
+      "source": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "E"
+        ],
+        [
+          "F"
+        ]
+      ],
+      "target": [
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "demand": 4,
+      "admissible_pairs": 2,
+      "delivered": 4,
+      "exhaustive_batch": 4,
+      "identical_receipt": true
+    },
+    {
+      "case": "six receivers",
+      "source": [
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "target": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "E"
+        ],
+        [
+          "F"
+        ]
+      ],
+      "demand": 4,
+      "admissible_pairs": 2,
+      "delivered": 3,
+      "exhaustive_batch": 3,
+      "identical_receipt": true
+    },
+    {
+      "case": "larger batch",
+      "source": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "E"
+        ],
+        [
+          "F"
+        ]
+      ],
+      "target": [
+        [
+          "A",
+          "B",
+          "C"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "demand": 4,
+      "admissible_pairs": 3,
+      "delivered": 4,
+      "exhaustive_batch": 4,
+      "identical_receipt": true
+    },
+    {
+      "case": "batch optimization limit",
+      "source": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "C"
+        ],
+        [
+          "D"
+        ],
+        [
+          "E"
+        ],
+        [
+          "F"
+        ]
+      ],
+      "target": [
+        [
+          "A",
+          "B",
+          "X"
+        ],
+        [
+          "A",
+          "B",
+          "Y"
+        ]
+      ],
+      "demand": 6,
+      "admissible_pairs": 2,
+      "delivered": 4,
+      "exhaustive_batch": 6,
+      "identical_receipt": true
+    }
+  ],
+  "previous_R008": {
+    "six senders": "NO_SAFE_NONUNIQUE_GROUPS",
+    "six receivers": "NO_SAFE_NONUNIQUE_GROUPS"
+  },
+  "exhaustive_one_vs_six": {
+    "peer_mask_subsets": 64,
+    "directions": 2,
+    "cases": 128,
+    "mismatches": 0
+  }
+}

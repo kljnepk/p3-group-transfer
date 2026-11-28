@@ -1,0 +1,28 @@
+{
+  "compatible": [
+    [
+      true,
+      true,
+      false
+    ],
+    [
+      false,
+      true,
+      true
+    ],
+    [
+      true,
+      false,
+      true
+    ]
+  ],
+  "delivered": 4,
+  "selected_pairs": 2,
+  "source_ports": [
+    2,
+    3
+  ],
+  "target_ports": [
+    3
+  ]
+}
