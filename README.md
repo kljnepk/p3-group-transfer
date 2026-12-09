@@ -26,7 +26,7 @@ Run `python3 -B verify.py` to check the reference implementation. [Implementatio
 
 ## Provenance
 
-Piotr Wyszyński filed Polish patent application P.457188 on 1 October 2026 for group-based transfer between distributed emulation models. This reference implementation was prepared with AI assistance. [Citation](CITATION.cff)
+Piotr Wyszyński filed Polish patent application P.457188 on 1 October 2026 for group-based transfer between distributed emulation models. [Citation](CITATION.cff)
 
 ## License
 
