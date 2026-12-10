@@ -172,6 +172,19 @@ class RecoveryCoordinator(rt.Coordinator):
             target=self.remote('target','r005.observe_tx',{'txn_id':txid})
             self._validate_observation(source,txid,plan,'source')
             self._validate_observation(target,txid,plan,'target')
+            # A source invalidated before export cannot subsequently export this
+            # transaction. An aborted source with no bundle is the durable retry
+            # case after a lost abort acknowledgement. Never infer this from a
+            # timeout, an absent record, or an already exported bundle.
+            if (row['stage'] in {'EXPORTING', 'BLOCKED', 'ABORTING'}
+                    and row['bundle'] is None and row['receipt'] is None
+                    and source['state'] in {'INVALIDATED', 'ABORTED'}
+                    and source['bundle'] is None
+                    and target['state'] in {'PREPARED', 'INVALIDATED', 'ABORTED'}
+                    and target['bundle'] is None):
+                reason = (row['reason'] if row['stage'] == 'ABORTING'
+                          else 'SOURCE_INVALIDATED_BEFORE_EXPORT')
+                return self.abort_before_export(txid, reason)
             if source['state'] not in {'OUTBOX','EXPORTED','ABORTED'}:
                 return {'txn_id':txid,'status':'PENDING','reason':'SOURCE_NOT_OUTBOX','source_state':source['state']}
             bundle=self._verified_bundle(source,txid,plan)
