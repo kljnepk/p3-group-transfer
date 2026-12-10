@@ -33,6 +33,11 @@ def profile(value: Any) -> str:
     return value
 
 
+def node_id(value: Any) -> str:
+    require(type(value) is str and re.fullmatch(r"[0-9a-f]{64}", value) is not None, "INVALID_INSTANCE_ID")
+    return value
+
+
 def class_key(role: str) -> str:
     require(role in {"source", "target"}, "INVALID_ROLE")
     return "buffer-port-" + role
@@ -625,6 +630,8 @@ def rpc(endpoint: dict, op: str, params: dict, log: Path | None = None, admin: b
     integer(endpoint["port"], 1, 65535)
     secret = endpoint["admin_token" if admin else "token"]
     message = {"protocol": PROTOCOL, "token": secret, "op": op, "params": params}
+    if "instance_id" in endpoint:
+        message["instance_id"] = node_id(endpoint["instance_id"])
     encoded = (canonical(message) + "\n").encode("ascii")
     require(len(encoded) <= MAX_MESSAGE, "MESSAGE_TOO_LARGE")
     sent = {"peer": endpoint["role"], "op": op, "params": params}
@@ -840,7 +847,15 @@ def install_loopback_guard() -> None:
     sys.addaudithook(audit)
 
 
-def serve(folder: Path, config: dict, factory) -> None:
+def serve(folder: Path, config: dict, factory, *, listen_port: int = 0,
+          supervised: bool = True, lifetime: float | None = 240,
+          instance_id: str | None = None) -> None:
+    integer(listen_port, 0, 65535)
+    require(type(supervised) is bool, "INVALID_SUPERVISION")
+    require(lifetime is None or (type(lifetime) in (int, float) and 0 < lifetime < 2**31), "INVALID_LIFETIME")
+    if instance_id is not None:
+        node_id(instance_id)
+    require(supervised or (instance_id is not None and listen_port > 0), "INDEPENDENT_NODE_ID_REQUIRED")
     fields(config, {"role", "token", "admin_token"}, {"model", "peers"})
     require(config["role"] in {"source", "target", "coordinator"}, "INVALID_ROLE")
     for field in ("token", "admin_token"):
@@ -861,7 +876,8 @@ def serve(folder: Path, config: dict, factory) -> None:
             sys.stdin.buffer.read(1)
         finally:
             stop.set()
-    threading.Thread(target=parent_watch, daemon=True).start()
+    if supervised:
+        threading.Thread(target=parent_watch, daemon=True).start()
     def stop_signal(_sig, _frame):
         stop.set()
     signal.signal(signal.SIGTERM, stop_signal)
@@ -877,11 +893,13 @@ def serve(folder: Path, config: dict, factory) -> None:
                 raw = self.rfile.readline(MAX_MESSAGE + 1)
                 require(raw.endswith(b"\n") and len(raw) <= MAX_MESSAGE, "MESSAGE_TOO_LARGE_OR_TRUNCATED")
                 obj = strict_loads(raw)
-                fields(obj, {"protocol", "token", "op", "params"})
+                fields(obj, {"protocol", "token", "op", "params"}, {"instance_id"})
                 require(obj["protocol"] == PROTOCOL, "INVALID_PROTOCOL")
                 require(type(obj["token"]) is str, "AUTHENTICATION_FAILED")
                 admin = hmac.compare_digest(obj["token"], config["admin_token"])
                 require(admin or hmac.compare_digest(obj["token"], config["token"]), "AUTHENTICATION_FAILED")
+                require(("instance_id" not in obj) if instance_id is None else obj.get("instance_id") == instance_id,
+                        "INSTANCE_ID_MISMATCH")
                 require(type(obj["op"]) is str and len(obj["op"]) <= 80, "INVALID_OPERATION")
                 op, params = obj["op"], obj["params"]
                 accepted = True
@@ -893,6 +911,8 @@ def serve(folder: Path, config: dict, factory) -> None:
                 elif op == "health":
                     fields(params, set())
                     answer = {"role": config["role"], "pid": os.getpid(), "bind": "127.0.0.1", "protocol": PROTOCOL}
+                    if instance_id is not None:
+                        answer["instance_id"] = instance_id
                 else:
                     answer = store.dispatch(op, params, admin)
                 reply = {"ok": True, "data": answer}
@@ -913,7 +933,7 @@ def serve(folder: Path, config: dict, factory) -> None:
                 append_log(log, {"seq": requests[0], "reply_delivery": "UNKNOWN"})
 
     class Server(socketserver.TCPServer):
-        allow_reuse_address = False
+        allow_reuse_address = listen_port != 0
         request_queue_size = 8
         timeout = 0.2
         def verify_request(self, request, address):
@@ -922,11 +942,14 @@ def serve(folder: Path, config: dict, factory) -> None:
             append_log(folder / "errors.jsonl", {"type": "HANDLER_ERROR"})
 
     try:
-        with Server(("127.0.0.1", 0), Handler) as server:
-            print(canonical({"ready": True, "role": config["role"], "pid": os.getpid(), "python": list(sys.version_info[:3]),
-                             "host": "127.0.0.1", "port": server.server_address[1], "protocol": PROTOCOL,
-                             "model_id": store.name if config["role"] != "coordinator" else "coordinator"}), flush=True)
-            while not stop.is_set() and time.monotonic() - birth < 240:
+        with Server(("127.0.0.1", listen_port), Handler) as server:
+            ready = {"ready": True, "role": config["role"], "pid": os.getpid(), "python": list(sys.version_info[:3]),
+                     "host": "127.0.0.1", "port": server.server_address[1], "protocol": PROTOCOL,
+                     "model_id": store.name if config["role"] != "coordinator" else "coordinator"}
+            if instance_id is not None:
+                ready["instance_id"] = instance_id
+            print(canonical(ready), flush=True)
+            while not stop.is_set() and (lifetime is None or time.monotonic() - birth < lifetime):
                 server.handle_request()
     finally:
         store.close()
