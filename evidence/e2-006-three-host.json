@@ -1,0 +1,198 @@
+{
+  "schema": "P3_MULTIHOST_VALIDATION_1",
+  "stage": "E2-006",
+  "run_started_utc": "2026-12-10T23:38:56Z",
+  "tested_commit": "9ff670834213a16d22b0aa3d998d8a72e647589a",
+  "tested_tree": "3009f35b6712ad0d9fa94b59a269958c204a4b7a",
+  "tested_files": 33,
+  "source_receipt": {
+    "sha256": "dcd763931ab775874c73ef4ed4bb1c301e97367774e9d2885327753fea94ccd0",
+    "archive_crc": "PASS",
+    "manifest_entries_verified": 7,
+    "retention": "private owner archive",
+    "parent_receipt_sha256": "72f4b896b58112285df9f2a9b20c83adcd8cbe972ad4123330de8e8cbf6cf00e"
+  },
+  "environment": {
+    "host_count": 3,
+    "distinct_machine_identity_check": "PASS",
+    "fixture": false,
+    "transport": "two independent authenticated SSH forwards to loopback TCP",
+    "hosts": {
+      "source": {
+        "os": "Linux",
+        "architecture": "x86_64",
+        "service_python": "3.12.3"
+      },
+      "coordinator": {
+        "os": "Darwin",
+        "architecture": "x86_64",
+        "service_python": "3.13.10"
+      },
+      "target": {
+        "os": "Linux",
+        "architecture": "aarch64",
+        "service_python": "3.13.5"
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "name": "source_tunnel_interruption",
+      "checkpoint": "READY",
+      "pending_reason": "NO_CONFIRMED_REPLY",
+      "source_available": 4,
+      "source_reserved": 2,
+      "target_available": 0,
+      "source_restart": true,
+      "resumed_delivery": 2
+    },
+    {
+      "name": "target_tunnel_interruption",
+      "checkpoint": "OUTBOX",
+      "pending_reason": "NO_CONFIRMED_REPLY",
+      "source_available": 2,
+      "source_exported": 2,
+      "source_outbox": 2,
+      "target_available": 2,
+      "target_restart": true,
+      "resumed_delivery": 2
+    },
+    {
+      "name": "stale_target_revision",
+      "status": "ABORTED",
+      "reason": "STALE_GENERATION",
+      "source_available": 2,
+      "source_exported": 4,
+      "target_available": 4,
+      "source_record": "ABORTED",
+      "target_abort_fence": 1,
+      "attached_items": 0
+    },
+    {
+      "name": "coordinator_restart_after_delivery",
+      "checkpoint": "DELIVERED",
+      "resumed_delivery": 1
+    },
+    {
+      "name": "final_transfer",
+      "delivery": 1
+    }
+  ],
+  "transactions": [
+    {
+      "id": "MH-SOURCE",
+      "q": 2,
+      "cargo_ids": [
+        "CARGO_0001",
+        "CARGO_0002"
+      ],
+      "digest": "087e6751ca81db64c03c31b40d27a4f072af543341f7f6f92f23c194c308a1fb",
+      "bundle_sha256": "d1f91ecfe4a0bf7d22dd454311f6f4ba5bc4debe00cf117057b4819c1925ad54",
+      "coordinator_state": "DONE",
+      "source_state": "EXPORTED",
+      "target_state": "DELIVERED",
+      "receipt_crosscheck": "PASS",
+      "bundle_hash_crosscheck": "PASS"
+    },
+    {
+      "id": "MH-TARGET",
+      "q": 2,
+      "cargo_ids": [
+        "CARGO_0003",
+        "CARGO_0004"
+      ],
+      "digest": "e30e43068a513c3ccb622f904d0771b9020751d11101b6126372549d7618dff6",
+      "bundle_sha256": "7f9919bf6c1baf3660681d0e2e2ad68af871917cc21b0cce2ff9edfed03035e8",
+      "coordinator_state": "DONE",
+      "source_state": "EXPORTED",
+      "target_state": "DELIVERED",
+      "receipt_crosscheck": "PASS",
+      "bundle_hash_crosscheck": "PASS"
+    },
+    {
+      "id": "MH-COORD",
+      "q": 1,
+      "cargo_ids": [
+        "CARGO_0005"
+      ],
+      "digest": "78116c24a5aa5355ff3729d60a50d76ac7046307b3f8443009eaaddb0df3f574",
+      "bundle_sha256": "f4ebb85dbcf0a1e5dff76647a79e60549e2fee626fe6af45850a5218d42d0e18",
+      "coordinator_state": "DONE",
+      "source_state": "EXPORTED",
+      "target_state": "DELIVERED",
+      "receipt_crosscheck": "PASS",
+      "bundle_hash_crosscheck": "PASS"
+    },
+    {
+      "id": "MH-FINAL",
+      "q": 1,
+      "cargo_ids": [
+        "CARGO_0006"
+      ],
+      "digest": "591abffed41129796246d840debc2099607fbb8f50a8063eefb1aa759b5c0631",
+      "bundle_sha256": "85c3f5d4bda1a4a6744e17e799bfde8c11d2c9c10851f99fb89913ec628b5040",
+      "coordinator_state": "DONE",
+      "source_state": "EXPORTED",
+      "target_state": "DELIVERED",
+      "receipt_crosscheck": "PASS",
+      "bundle_hash_crosscheck": "PASS"
+    }
+  ],
+  "final_inventory": {
+    "initial": 6,
+    "source_active": 0,
+    "source_exported": 6,
+    "target_active": 6,
+    "active_duplicates": 0,
+    "completed_transactions": 4,
+    "aborted_stale_transactions": 1,
+    "payload_hash_matches": 6
+  },
+  "payload_audit": [
+    {
+      "cargo_id": "CARGO_0001",
+      "source_payload_sha256": "f4ae49f3117c5ad9ed4a024d1ad916270c547b0a92b99e9a5ac3646928d76e00",
+      "target_payload_sha256": "f4ae49f3117c5ad9ed4a024d1ad916270c547b0a92b99e9a5ac3646928d76e00"
+    },
+    {
+      "cargo_id": "CARGO_0002",
+      "source_payload_sha256": "36bda1e28e5fb5bed556b9e9e8eb6dedf25b3ae1ef4bc484c03566038d76fec7",
+      "target_payload_sha256": "36bda1e28e5fb5bed556b9e9e8eb6dedf25b3ae1ef4bc484c03566038d76fec7"
+    },
+    {
+      "cargo_id": "CARGO_0003",
+      "source_payload_sha256": "84323765105e9c439219ea56326b8a003279cbf502b851c907565499f54071a7",
+      "target_payload_sha256": "84323765105e9c439219ea56326b8a003279cbf502b851c907565499f54071a7"
+    },
+    {
+      "cargo_id": "CARGO_0004",
+      "source_payload_sha256": "8553ae27aafd22e8fa6df9f7b4dc3eba7ce7b134ae23514708dc08041cfee02a",
+      "target_payload_sha256": "8553ae27aafd22e8fa6df9f7b4dc3eba7ce7b134ae23514708dc08041cfee02a"
+    },
+    {
+      "cargo_id": "CARGO_0005",
+      "source_payload_sha256": "6bd14a7bcdfa58c7ea4e21aac19e46a48d712ec6c857cca89bd2bdff830987e4",
+      "target_payload_sha256": "6bd14a7bcdfa58c7ea4e21aac19e46a48d712ec6c857cca89bd2bdff830987e4"
+    },
+    {
+      "cargo_id": "CARGO_0006",
+      "source_payload_sha256": "51727baf0b882f8b2658e2c3e38a6d09d3845555261891610502126ec6c1482c",
+      "target_payload_sha256": "51727baf0b882f8b2658e2c3e38a6d09d3845555261891610502126ec6c1482c"
+    }
+  ],
+  "audits": {
+    "source": "PASS",
+    "target": "PASS",
+    "coordinator": "PASS",
+    "all_retries_and_ledger": "PASS",
+    "source_cleanup_reported": "CONFIRMED",
+    "target_cleanup_reported": "CONFIRMED"
+  },
+  "acceptance": "PASS for this owner-run controlled three-host scenario; receipt and audit extracts independently cross-checked, not direct physical-host or raw database inspection",
+  "limits": [
+    "Sequential synthetic transfers; not a throughput or endurance benchmark",
+    "Controlled service restarts and forwarding interruptions, not forced power loss",
+    "No arbitrary-fault or hostile-peer guarantee",
+    "Private paths, host aliases, network addresses, machine identity hashes, credentials and raw databases omitted"
+  ]
+}
