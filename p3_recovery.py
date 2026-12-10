@@ -165,6 +165,10 @@ class RecoveryCoordinator(rt.Coordinator):
         row=self.row(txid)
         if row['stage'] in {'DONE','ABORTED'}:
             return json.loads(row['result'])
+        if row['stage'] == 'ABORTING':
+            # The abort intent was persisted before either owner was contacted.
+            # Replay it even when the owner had no original preparation record.
+            return self.abort_before_export(txid, row['reason'])
         plan=json.loads(row['plan'])
         rt.check_plan(plan)
         try:
