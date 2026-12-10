@@ -24,6 +24,10 @@ P3 and exhaustive group search chose the same batch size on all 256 two-by-two l
 
 Run `python3 -B verify.py` to check the reference implementation. [Implementation and tests for claims 1–12](docs/coverage.md)
 
+## Physical multi-host validation
+
+A controlled two-computer experiment preserved the transferred loads through an SSH tunnel outage, target restart and coordinator restart. [Experiment protocol, results and limits](docs/multihost-validation.md)
+
 ## Provenance
 
 Piotr Wyszyński filed Polish patent application P.457188 on 1 October 2026 for group-based transfer between distributed emulation models. [Citation](CITATION.cff)

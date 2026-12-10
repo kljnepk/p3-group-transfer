@@ -1,0 +1,99 @@
+{
+  "schema": "P3_MULTIHOST_VALIDATION_1",
+  "stage": "E2-005",
+  "run_started_utc": "2026-12-10T23:03:33Z",
+  "tested_commit": "9ff670834213a16d22b0aa3d998d8a72e647589a",
+  "tested_tree": "3009f35b6712ad0d9fa94b59a269958c204a4b7a",
+  "tested_files": 33,
+  "source_receipt": {
+    "sha256": "72f4b896b58112285df9f2a9b20c83adcd8cbe972ad4123330de8e8cbf6cf00e",
+    "archive_crc": "PASS",
+    "manifest_entries_verified": 6,
+    "retention": "private owner archive"
+  },
+  "environment": {
+    "host_count": 2,
+    "distinct_machine_identity_check": "PASS",
+    "host_1": {
+      "roles": [
+        "source",
+        "coordinator"
+      ],
+      "os": "Darwin",
+      "architecture": "x86_64",
+      "launcher_python": "3.10.11"
+    },
+    "host_2": {
+      "roles": [
+        "target"
+      ],
+      "os": "Linux",
+      "architecture": "aarch64",
+      "python": "3.13.5"
+    },
+    "transport": "SSH local forwarding to loopback TCP",
+    "fixture": false
+  },
+  "before_outage": {
+    "source_available": 2,
+    "source_outbox": 4,
+    "target_available": 0,
+    "stage": "OUTBOX"
+  },
+  "during_outage": {
+    "status": "PENDING",
+    "reason": "NO_CONFIRMED_REPLY",
+    "stage": "OUTBOX",
+    "source_available": 2,
+    "source_outbox": 4,
+    "target_available": 0,
+    "target_process_still_running": true
+  },
+  "recovery": {
+    "target_restarted": true,
+    "tunnel_reconnected": true,
+    "coordinator_restarted": true,
+    "identical_receipt_on_retry": true,
+    "final_status": "DONE"
+  },
+  "final_inventory": {
+    "initial": 6,
+    "source_available": 2,
+    "source_exported": 4,
+    "target_available": 4,
+    "active_duplicates": 0,
+    "matching_transferred_payload_hashes": 4,
+    "source_audit_integrity": "PASS",
+    "target_audit_integrity": "PASS"
+  },
+  "payload_audit": [
+    {
+      "cargo_id": "CARGO_0001",
+      "source_payload_sha256": "f4ae49f3117c5ad9ed4a024d1ad916270c547b0a92b99e9a5ac3646928d76e00",
+      "target_payload_sha256": "f4ae49f3117c5ad9ed4a024d1ad916270c547b0a92b99e9a5ac3646928d76e00"
+    },
+    {
+      "cargo_id": "CARGO_0002",
+      "source_payload_sha256": "36bda1e28e5fb5bed556b9e9e8eb6dedf25b3ae1ef4bc484c03566038d76fec7",
+      "target_payload_sha256": "36bda1e28e5fb5bed556b9e9e8eb6dedf25b3ae1ef4bc484c03566038d76fec7"
+    },
+    {
+      "cargo_id": "CARGO_0003",
+      "source_payload_sha256": "84323765105e9c439219ea56326b8a003279cbf502b851c907565499f54071a7",
+      "target_payload_sha256": "84323765105e9c439219ea56326b8a003279cbf502b851c907565499f54071a7"
+    },
+    {
+      "cargo_id": "CARGO_0004",
+      "source_payload_sha256": "8553ae27aafd22e8fa6df9f7b4dc3eba7ce7b134ae23514708dc08041cfee02a",
+      "target_payload_sha256": "8553ae27aafd22e8fa6df9f7b4dc3eba7ce7b134ae23514708dc08041cfee02a"
+    }
+  ],
+  "target_cleanup_reported": "CONFIRMED",
+  "acceptance": "PASS for this controlled scenario; receipt and audit reports checked, not independent access to the physical hosts or raw database files",
+  "limits": [
+    "One controlled synthetic transfer",
+    "Not a throughput or endurance benchmark",
+    "Not a hostile-peer, partition-tolerance guarantee, or industrial integration validation",
+    "Machine identity hashes, addresses, local paths, credentials, PIDs and raw databases are omitted"
+  ]
+}
