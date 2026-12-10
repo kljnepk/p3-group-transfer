@@ -240,6 +240,7 @@ class Model:
         CREATE TABLE IF NOT EXISTS tx(
           txn_id TEXT PRIMARY KEY, params TEXT NOT NULL, state TEXT NOT NULL,
           allocation TEXT NOT NULL, bundle TEXT, result TEXT);
+        CREATE TABLE IF NOT EXISTS abort_fences(txn_id TEXT PRIMARY KEY);
         CREATE TABLE IF NOT EXISTS events(
           seq INTEGER PRIMARY KEY AUTOINCREMENT, event TEXT NOT NULL, data TEXT NOT NULL);
         """)
@@ -384,6 +385,9 @@ class Model:
         generation = integer(p["generation"], 1, 2**63 - 1)
         ident(p["group_id"])
         with transaction(self.db):
+            # Cancellation may have overtaken the original prepare request.
+            require(self.db.execute("SELECT 1 FROM abort_fences WHERE txn_id=?", (txid,)).fetchone() is None,
+                    "RESERVATION_INVALID")
             old = self.txrow(txid)
             if old:
                 require(old["params"] == canonical(p), "TX_ID_CONFLICT")
@@ -432,7 +436,12 @@ class Model:
         with transaction(self.db):
             row = self.txrow(txid)
             if row is None:
-                return {"txn_id": txid, "status": "NOT_FOUND"}
+                # Persist the negative decision before acknowledging cancellation.
+                # An absent reservation alone is not a terminal state.
+                inserted = self.db.execute("INSERT OR IGNORE INTO abort_fences VALUES(?)", (txid,))
+                if inserted.rowcount:
+                    self.event("ABORT_FENCE_CREATED", {"txn_id": txid})
+                return {"txn_id": txid, "status": "ABORTED"}
             require(row["state"] not in {"OUTBOX", "EXPORTED", "DELIVERED"}, "ALREADY_EXPORTED_OR_DELIVERED")
             self.db.execute("UPDATE items SET state='AVAILABLE',txn_id=NULL WHERE txn_id=? AND state='RESERVED'", (txid,))
             self.db.execute("UPDATE tx SET state='ABORTED' WHERE txn_id=?", (txid,))
@@ -722,7 +731,8 @@ class Coordinator:
         self.change(txid, "ABORTING", reason=reason)
         try:
             for role in ("source", "target"):
-                self.remote(role, "abort", {"txn_id": txid})
+                ack = self.remote(role, "abort", {"txn_id": txid})
+                require(ack == {"txn_id": txid, "status": "ABORTED"}, "ABORT_ACK_MISMATCH")
         except (OSError, Refusal) as exc:
             return {"txn_id": txid, "status": "PENDING", "stage": "ABORTING", "reason": str(exc)}
         result = {"txn_id": txid, "status": "ABORTED", "reason": reason}
