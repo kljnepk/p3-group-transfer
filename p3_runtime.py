@@ -707,6 +707,14 @@ class Coordinator:
             if row:
                 require(row["plan"] == canonical(plan), "TX_ID_CONFLICT")
             else:
+                # A self-consistent digest is not evidence that the owners offered
+                # these groups. Admit only the exact, durably issued plan. Existing
+                # transaction records keep their original retry/recovery semantics.
+                issued = self.db.execute(
+                    "SELECT 1 FROM events WHERE event='PLAN_CREATED' AND data=? LIMIT 1",
+                    (canonical(plan),),
+                ).fetchone()
+                require(issued is not None, "RELATION_NOT_ISSUED")
                 self.db.execute("INSERT INTO tx VALUES(?,?,?,?,?,?,?)", (txid, canonical(plan), "PREPARING", None, None, None, None))
         return self.advance(txid, stop_after)
 
