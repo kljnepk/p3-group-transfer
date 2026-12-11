@@ -1,0 +1,156 @@
+{
+  "schema": "P3_E2_009_PROFILE_SUMMARY_1",
+  "stage": "E2-009",
+  "run_started_utc": "2026-12-11T00:52:45Z",
+  "tested_commit": "9ff670834213a16d22b0aa3d998d8a72e647589a",
+  "tested_tree": "3009f35b6712ad0d9fa94b59a269958c204a4b7a",
+  "tested_files": 33,
+  "receipt": {
+    "sha256": "7133771ad3f7e308a91ae00cbe5d7e5ec7265f5fce7381acd56fac79be4a9076",
+    "manifest_entries_verified": 13,
+    "crc": "PASS",
+    "samples_sha256": "97dffe2a05c154593274569a84467847e52f2a9b2ad2da1347728da54ac16c0e",
+    "profiler_sha256": "0d3f947290af4fa96c742a18a902db63e5589fc76dbc3bd4067fb2278f302134",
+    "coordinator_profile_sha256": "4a3b1fb7273519b74e92c653c8ef6c1b0b0769a24e4b8bd457deefd4a2e9dace",
+    "source_profile_sha256": "3d34d1cb11b305a5c31ee068b6dbc2a4e9a75aa879bbfa1411f8f3947a051a9c",
+    "target_profile_sha256": "7a07bb1e2adce3930eb782bb3a72f0b3858fb8f3c6dc236d525e0032092161b3",
+    "retention": "private owner archive"
+  },
+  "environment": {
+    "host_count": 3,
+    "fixture": false,
+    "distinct_machine_identity_check": "PASS",
+    "source": "Linux x86_64",
+    "coordinator": "Darwin x86_64",
+    "target": "Linux aarch64",
+    "transport": "two SSH forwards to loopback TCP"
+  },
+  "protocol": {
+    "server": "single-threaded TCPServer",
+    "instrumentation": "wrapper of original dispatch and RPC functions; runtime files unchanged",
+    "client_counts": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "transactions_per_phase": 32,
+    "client_timing_rows": 192,
+    "matched_peer_calls": 1539,
+    "source_peer_calls": 854,
+    "target_peer_calls": 685,
+    "coordinator_dispatches": 530,
+    "owner_dispatches": {
+      "source": 862,
+      "target": 695
+    }
+  },
+  "performance": {
+    "method": "Mean duration components per client cycle, milliseconds rounded to three decimals. Client non-dispatch = sum of client RPC durations minus coordinator dispatch; coordinator exclusive = dispatch minus nested RPC duration; peer non-dispatch = nested RPC duration minus matched owner dispatch. Overlapping client sums are not phase wall time. Monotonic durations measured on each host.",
+    "phases": [
+      {
+        "clients": 1,
+        "completed": 32,
+        "peer_calls": 288,
+        "completed_per_second": 3.244506463883746,
+        "mean_ms_per_cycle": {
+          "client_non_dispatch_ms": 1.914,
+          "coordinator_exclusive_ms": 9.232,
+          "owner_dispatch_ms": 109.421,
+          "peer_non_dispatch_ms": 186.488,
+          "coordinator_dispatch_ms": 305.141,
+          "peer_rpc_ms": 295.909
+        },
+        "cycle_median_ms": 298.69,
+        "cycle_p95_ms": 339.593
+      },
+      {
+        "clients": 2,
+        "completed": 32,
+        "peer_calls": 288,
+        "completed_per_second": 3.2511001973006417,
+        "mean_ms_per_cycle": {
+          "client_non_dispatch_ms": 307.7,
+          "coordinator_exclusive_ms": 8.168,
+          "owner_dispatch_ms": 112.865,
+          "peer_non_dispatch_ms": 184.868,
+          "coordinator_dispatch_ms": 305.9,
+          "peer_rpc_ms": 297.733
+        },
+        "cycle_median_ms": 599.285,
+        "cycle_p95_ms": 728.876
+      },
+      {
+        "clients": 4,
+        "completed": 32,
+        "peer_calls": 288,
+        "completed_per_second": 3.328602861986044,
+        "mean_ms_per_cycle": {
+          "client_non_dispatch_ms": 900.449,
+          "coordinator_exclusive_ms": 8.813,
+          "owner_dispatch_ms": 111.362,
+          "peer_non_dispatch_ms": 178.783,
+          "coordinator_dispatch_ms": 298.958,
+          "peer_rpc_ms": 290.146
+        },
+        "cycle_median_ms": 1200.642,
+        "cycle_p95_ms": 1278.975
+      },
+      {
+        "clients": 8,
+        "completed": 32,
+        "peer_calls": 288,
+        "completed_per_second": 3.2044088143878864,
+        "mean_ms_per_cycle": {
+          "client_non_dispatch_ms": 2181.884,
+          "coordinator_exclusive_ms": 7.272,
+          "owner_dispatch_ms": 115.481,
+          "peer_non_dispatch_ms": 187.958,
+          "coordinator_dispatch_ms": 310.71,
+          "peer_rpc_ms": 303.439
+        },
+        "cycle_median_ms": 2490.668,
+        "cycle_p95_ms": 2545.179
+      },
+      {
+        "clients": 16,
+        "completed": 32,
+        "peer_calls": 288,
+        "completed_per_second": 2.6088329593051656,
+        "mean_ms_per_cycle": {
+          "client_non_dispatch_ms": 3905.785,
+          "coordinator_exclusive_ms": 7.831,
+          "owner_dispatch_ms": 114.696,
+          "peer_non_dispatch_ms": 187.225,
+          "coordinator_dispatch_ms": 309.752,
+          "peer_rpc_ms": 301.921
+        },
+        "cycle_median_ms": 2785.523,
+        "cycle_p95_ms": 6146.808
+      }
+    ]
+  },
+  "inventory": {
+    "initial": 176,
+    "completed_transactions": 169,
+    "aborted_transactions": 8,
+    "source_available": 7,
+    "source_exported": 169,
+    "target_available": 169,
+    "active_duplicates": 0,
+    "capacity_violations_in_audit": 0,
+    "payload_hash_matches": 169,
+    "bundle_hash_matches": 169,
+    "receipt_matches": 169,
+    "same_id_identical_responses": 16
+  },
+  "acceptance": "Original receipt SHA-256, CRC and exact manifest coverage verified; all 192 client rows, 530 coordinator dispatches, 1539 ordered peer calls and corresponding owner operations cross-checked. Recomputed statistics, synthetic payload hashes, terminal results, receipts and audit extracts. Not independent direct host or raw database inspection.",
+  "limits": [
+    "Instrumented run; timing wrapper may affect measurements",
+    "Residuals include framing, logging and connection overhead, not isolated queue or network latency",
+    "Fixed phase order and changing inventories",
+    "Not a causal benchmark or a proof of maximum capacity",
+    "Private traces, identifiers, paths, credentials and raw databases omitted"
+  ]
+}
