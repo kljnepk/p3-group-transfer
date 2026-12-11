@@ -1,0 +1,166 @@
+{
+  "schema": "P3_CONCURRENT_CLIENT_VALIDATION_1",
+  "stage": "E2-008",
+  "run_started_utc": "2026-12-11T00:42:04Z",
+  "tested_commit": "9ff670834213a16d22b0aa3d998d8a72e647589a",
+  "tested_tree": "3009f35b6712ad0d9fa94b59a269958c204a4b7a",
+  "tested_files": 33,
+  "receipt": {
+    "sha256": "e08341590732e5999e0f564f0a39294c59d6460f1add3b60fdee9ae935c079c8",
+    "crc": "PASS",
+    "manifest_entries_verified": 9,
+    "samples_sha256": "6b88d88ad3a0145a47278162ec511bf85a8debdc5220e877b89e9fffcf64fa8b",
+    "retention": "private owner archive"
+  },
+  "environment": {
+    "host_count": 3,
+    "distinct_machine_identity_check": "PASS",
+    "fixture": false,
+    "source": {
+      "os": "Linux",
+      "architecture": "x86_64",
+      "service_python": "3.12.3"
+    },
+    "coordinator": {
+      "os": "Darwin",
+      "architecture": "x86_64",
+      "service_python": "3.13.10"
+    },
+    "target": {
+      "os": "Linux",
+      "architecture": "aarch64",
+      "service_python": "3.13.5"
+    },
+    "transport": "two SSH forwards to loopback TCP"
+  },
+  "protocol": {
+    "server": "single-threaded TCPServer",
+    "client_counts": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "phase_order": "ascending; same stores; inventory changes",
+    "transactions_per_phase": 32,
+    "units_per_transfer": 1,
+    "distinct_transfer_requests": 177,
+    "initial_requests_including_same_id": 192,
+    "additional_exact_replays": 176,
+    "initial_source_units": 176,
+    "contention": {
+      "clients": 16,
+      "free_slots": 8
+    },
+    "same_id_clients": 16
+  },
+  "performance": {
+    "method": "Median and nearest-rank P95/P99 recomputed from per-request monotonic samples; latency rounded to three decimals. Phase wall time is runner-reported.",
+    "phases": [
+      {
+        "clients": 1,
+        "transactions": 32,
+        "peak_overlapping_client_cycles": 1,
+        "wall_seconds": 10.183401141002832,
+        "done_per_second": 3.142368601306884,
+        "plan_median_ms": 79.226,
+        "transfer_median_ms": 239.194,
+        "replay_median_ms": 0.8,
+        "cycle_median_ms": 319.928,
+        "cycle_p95_ms": 339.85,
+        "cycle_p99_ms": 349.728,
+        "cycle_max_ms": 349.728
+      },
+      {
+        "clients": 2,
+        "transactions": 32,
+        "peak_overlapping_client_cycles": 2,
+        "wall_seconds": 10.054009145998862,
+        "done_per_second": 3.1828099154589355,
+        "plan_median_ms": 112.648,
+        "transfer_median_ms": 434.966,
+        "replay_median_ms": 110.717,
+        "cycle_median_ms": 609.057,
+        "cycle_p95_ms": 778.949,
+        "cycle_p99_ms": 779.682,
+        "cycle_max_ms": 779.682
+      },
+      {
+        "clients": 4,
+        "transactions": 32,
+        "peak_overlapping_client_cycles": 4,
+        "wall_seconds": 10.024635427005705,
+        "done_per_second": 3.192136036567885,
+        "plan_median_ms": 178.732,
+        "transfer_median_ms": 720.111,
+        "replay_median_ms": 356.111,
+        "cycle_median_ms": 1250.927,
+        "cycle_p95_ms": 1330.345,
+        "cycle_p99_ms": 1331.046,
+        "cycle_max_ms": 1331.046
+      },
+      {
+        "clients": 8,
+        "transactions": 32,
+        "peak_overlapping_client_cycles": 8,
+        "wall_seconds": 10.113299988996005,
+        "done_per_second": 3.164150181920668,
+        "plan_median_ms": 315.714,
+        "transfer_median_ms": 1385.477,
+        "replay_median_ms": 828.662,
+        "cycle_median_ms": 2519.326,
+        "cycle_p95_ms": 2601.384,
+        "cycle_p99_ms": 2601.976,
+        "cycle_max_ms": 2601.976
+      },
+      {
+        "clients": 16,
+        "transactions": 32,
+        "peak_overlapping_client_cycles": 16,
+        "wall_seconds": 12.486285030994623,
+        "done_per_second": 2.56281191087394,
+        "plan_median_ms": 585.665,
+        "transfer_median_ms": 1368.343,
+        "replay_median_ms": 838.682,
+        "cycle_median_ms": 2855.616,
+        "cycle_p95_ms": 6285.835,
+        "cycle_p99_ms": 6286.545,
+        "cycle_max_ms": 6286.545
+      }
+    ],
+    "phase_wall_seconds_total": 58.23887173100229
+  },
+  "contention": {
+    "completed": 8,
+    "aborted": 8,
+    "abort_reason": "INSUFFICIENT_CAPACITY",
+    "target_abort_fences": 8
+  },
+  "same_id": {
+    "responses": 16,
+    "identical": true,
+    "unique_delivery": 1
+  },
+  "inventory": {
+    "initial": 176,
+    "source_active": 7,
+    "source_exported": 169,
+    "target_active": 169,
+    "completed_transactions": 169,
+    "aborted_transactions": 8,
+    "active_duplicates": 0,
+    "capacity_violations_in_audit": 0,
+    "payload_hash_matches": 169,
+    "bundle_hash_matches": 169,
+    "receipt_matches": 169
+  },
+  "acceptance": "Archive and manifest verified; all 192 client timing rows and three owner-run audit extracts cross-checked, all statistics independently recomputed, and source payload hashes recomputed from synthetic input. Exact replays reported by runner; 16 same-ID responses independently compared. No direct physical-host or raw database inspection.",
+  "limits": [
+    "Fixed phase order and changing inventories",
+    "Concurrent client cycles, not parallel server execution",
+    "No saturation, long endurance or fault-tolerance guarantee",
+    "Capacity audit is final/observed checkpoints, not a proof over all intermediate states",
+    "Private infrastructure data and raw databases omitted"
+  ]
+}
