@@ -1,0 +1,153 @@
+{
+  "schema": "P3_MULTIHOST_LOAD_1",
+  "stage": "E2-007",
+  "run_started_utc": "2026-12-10T23:55:16Z",
+  "tested_commit": "9ff670834213a16d22b0aa3d998d8a72e647589a",
+  "tested_tree": "3009f35b6712ad0d9fa94b59a269958c204a4b7a",
+  "tested_files": 33,
+  "source_receipt": {
+    "sha256": "dee96fe8cb2206a9d52e4f99166cddc8d5567f389f4470f0cb70839e6ec434df",
+    "archive_crc": "PASS",
+    "manifest_entries_verified": 8,
+    "samples_file_sha256": "9a4df713e7e2346e13faff89abc4598d0850e436b3d2778db07584d4e531845d",
+    "retention": "private owner archive"
+  },
+  "environment": {
+    "host_count": 3,
+    "distinct_machine_identity_check": "PASS",
+    "fixture": false,
+    "transport": "two independent SSH forwards to loopback TCP",
+    "hosts": {
+      "source": {
+        "os": "Linux",
+        "architecture": "x86_64",
+        "service_python": "3.12.3"
+      },
+      "coordinator": {
+        "os": "Darwin",
+        "architecture": "x86_64",
+        "service_python": "3.13.10"
+      },
+      "target": {
+        "os": "Linux",
+        "architecture": "aarch64",
+        "service_python": "3.13.5"
+      }
+    }
+  },
+  "protocol": {
+    "transactions": 240,
+    "clients": 1,
+    "units_per_transaction": 1,
+    "closed_loop": 60,
+    "paced": 180,
+    "paced_min_start_interval_seconds": 4,
+    "replay_each": true,
+    "forced_faults": false
+  },
+  "performance": {
+    "method": "Median and nearest-rank P95/P99 recomputed from per-transaction monotonic timing samples; milliseconds rounded to three decimal places. Wall time is from the owner report.",
+    "closed_loop": {
+      "transactions": 60,
+      "wall_seconds": 19.419247992998862,
+      "completed_per_second": 3.0897179963730594,
+      "plan_ms": {
+        "n": 60,
+        "min": 59.31,
+        "median": 78.85,
+        "p95": 93.144,
+        "p99": 108.044,
+        "max": 108.044,
+        "mean": 80.452
+      },
+      "transfer_ms": {
+        "n": 60,
+        "min": 199.165,
+        "median": 229.178,
+        "p95": 279.544,
+        "p99": 567.498,
+        "max": 567.498,
+        "mean": 236.9
+      },
+      "replay_ms": {
+        "n": 60,
+        "min": 0.86,
+        "median": 1.066,
+        "p95": 1.729,
+        "p99": 2.512,
+        "max": 2.512,
+        "mean": 1.157
+      },
+      "cycle_ms": {
+        "n": 60,
+        "min": 269.765,
+        "median": 309.574,
+        "p95": 369.423,
+        "p99": 649.979,
+        "max": 649.979,
+        "mean": 318.947
+      }
+    },
+    "paced": {
+      "transactions": 180,
+      "wall_seconds": 717.4856977070012,
+      "completed_per_second": 0.2508760809800928,
+      "plan_ms": {
+        "n": 180,
+        "min": 62.035,
+        "median": 173.842,
+        "p95": 259.773,
+        "p99": 359.769,
+        "max": 368.312,
+        "mean": 177.268
+      },
+      "transfer_ms": {
+        "n": 180,
+        "min": 200.346,
+        "median": 250.076,
+        "p95": 318.69,
+        "p99": 636.906,
+        "max": 699.253,
+        "mean": 266.414
+      },
+      "replay_ms": {
+        "n": 180,
+        "min": 0.878,
+        "median": 1.092,
+        "p95": 1.814,
+        "p99": 2.672,
+        "max": 2.675,
+        "mean": 1.181
+      },
+      "cycle_ms": {
+        "n": 180,
+        "min": 290.731,
+        "median": 435.851,
+        "p95": 562.334,
+        "p99": 806.754,
+        "max": 845.51,
+        "mean": 445.299
+      }
+    }
+  },
+  "inventory": {
+    "initial": 240,
+    "source_active": 0,
+    "source_exported": 240,
+    "target_active": 240,
+    "completed_transactions": 240,
+    "replays_reported": 240,
+    "receipt_matches": 240,
+    "bundle_hash_matches": 240,
+    "payload_hash_matches": 240,
+    "active_duplicates": 0
+  },
+  "audit": {
+    "coordinator": "PASS",
+    "source": "PASS",
+    "target": "PASS",
+    "timing_recalculation": "PASS",
+    "cleanup_reported": "CONFIRMED"
+  },
+  "scope": "Owner-run sequential test. Receipt and extracts cross-checked, not direct physical-host or raw database inspection. No concurrent clients, injected failures, sustained saturation, long endurance or industrial capacity claim."
+}
