@@ -19,4 +19,4 @@ P3 admitted larger batches than the one-label pool in 16 layouts, the same quant
 
 ## Reproduction
 
-The verification suite exercises 40 inherited checks, 18 original reference tests and seven wide-group regression tests, including recovery and the two examples. `python3 -B demo.py --output local-run` preserves databases and traces. The tests and examples require only Python. Regenerating the optional figure with `python3 figures/render_cycle.py` also requires Matplotlib.
+The release regression exercises 40 inherited checks and 67 additional tests (107 total), including wide-group cases, recovery, independent nodes, owner lifecycle, snapshots and the reference examples. `python3 -B demo.py --output local-run` preserves databases and traces. The tests and examples require only Python. Regenerating the optional figure with `python3 figures/render_cycle.py` also requires Matplotlib.

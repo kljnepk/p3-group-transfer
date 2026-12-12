@@ -21,7 +21,7 @@ The table maps tested behaviour to the author’s supplied text of Polish applic
 | 11 | The executable Python program performs the method in claim 1. | `python3 -B demo.py`. |
 | 12 | Stored program files are distributed as a ZIP. The distribution is checked after extraction into a clean directory. | The archived Python sources and the clean-extraction check. |
 
-The 65 checks passed on both Linux interpreters. [Run data](../evidence/r009-checks.json)
+The historical R009 suite had 65 checks. [Historical run data](../evidence/r009-checks.json) The RC2 runtime and tests add owner lifecycle and offline snapshots; 107 checks passed on each of three physical hosts. Claims 11 and 12 are additionally evidenced by clean wheel installations. See [release validation](release-validation.md). This is an engineering crosswalk for one scalar embodiment, not a legal opinion about the scope or validity of the application.
 
 The local labels express the declared compatibility of the models. The batch limit uses stock and free space. Industrial integration, performance under plant workloads and independent enforcement across operating-system accounts are outside these tests.
 

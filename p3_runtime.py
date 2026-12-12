@@ -246,6 +246,11 @@ class Model:
           txn_id TEXT PRIMARY KEY, params TEXT NOT NULL, state TEXT NOT NULL,
           allocation TEXT NOT NULL, bundle TEXT, result TEXT);
         CREATE TABLE IF NOT EXISTS abort_fences(txn_id TEXT PRIMARY KEY);
+        CREATE TABLE IF NOT EXISTS owner_operations(
+          op_id TEXT PRIMARY KEY, operation TEXT NOT NULL, request TEXT NOT NULL, result TEXT NOT NULL);
+        CREATE TABLE IF NOT EXISTS owner_consumed(
+          cargo_id TEXT PRIMARY KEY, delivery_txn_id TEXT NOT NULL REFERENCES tx(txn_id),
+          payload_digest TEXT NOT NULL, op_id TEXT NOT NULL);
         CREATE TABLE IF NOT EXISTS events(
           seq INTEGER PRIMARY KEY AUTOINCREMENT, event TEXT NOT NULL, data TEXT NOT NULL);
         """)
@@ -497,6 +502,8 @@ class Model:
                 require(occupied + alloc["quantity"] <= e["capacity"], "CAPACITY_CHANGED")
                 for item in bundle["items"][offset:offset + alloc["quantity"]]:
                     require(self.db.execute("SELECT 1 FROM items WHERE cargo_id=?", (item["cargo_id"],)).fetchone() is None, "CARGO_ALREADY_PRESENT")
+                    require(self.db.execute("SELECT 1 FROM owner_consumed WHERE cargo_id=?", (item["cargo_id"],)).fetchone() is None,
+                            "CARGO_ALREADY_CONSUMED")
                     self.db.execute("INSERT INTO items VALUES(?,?,?,?,?,?)", (item["cargo_id"], alloc["member_id"], p["profile"], "AVAILABLE", txid, canonical(item)))
                 offset += alloc["quantity"]
             require(offset == p["q"], "ALLOCATION_QUANTITY")

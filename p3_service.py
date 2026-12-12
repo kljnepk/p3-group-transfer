@@ -4,6 +4,7 @@ from pathlib import Path
 import sys
 
 import p3_recovery
+from p3_owner import OwnerModel
 import p3_runtime as rt
 
 
@@ -17,7 +18,7 @@ class Coordinator(p3_recovery.RecoveryCoordinator):
 
 def create_store(folder, config):
     if config["role"] != "coordinator":
-        return p3_recovery.RecoveryModel(folder, config["model"])
+        return OwnerModel(folder, config["model"])
     peers = config["peers"]
 
     def remote(role, op, params):
