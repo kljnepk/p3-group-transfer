@@ -1,0 +1,55 @@
+{
+  "evidence_basis": "Local execution reports plus independent inspection of synthetic SQLite archives and receipt digests. Raw databases, node bindings, credentials and private research are excluded.",
+  "one_host_assurance": {
+    "authorization_checks_reported": 38,
+    "crash_cases": 18,
+    "date_utc": "2026-12-12",
+    "delivered_units": 36,
+    "mixed_terminal_cuts_refused_by_auditor": 2,
+    "older_control_snapshots": 2,
+    "python_versions": [
+      "3.12.14",
+      "3.13.10"
+    ],
+    "terminal_snapshots": 54
+  },
+  "schema": "P3_RELEASE_VALIDATION_1",
+  "scope": "Controlled synthetic reference tests, not industrial qualification or security certification. Installed runtime and test sources retained in proposed 1.0.0 package.",
+  "tested_package_sha256": "ab4e0493b6a1fe4d5f5060b5d78d1bd5e9af8fb05a704f683814da22c7e3fd33",
+  "tested_package_version": "1.0.0rc2",
+  "three_host_run": {
+    "active_duplicates": 0,
+    "controlled_sigkill_recoveries": 3,
+    "date_utc": "2026-12-12",
+    "host_environments": {
+      "coordinator": {
+        "architecture": "x86_64",
+        "os": "Darwin",
+        "python": "3.13.10",
+        "sqlite": "3.53.4"
+      },
+      "source": {
+        "architecture": "x86_64",
+        "os": "Linux",
+        "python": "3.12.3",
+        "sqlite": "3.45.1"
+      },
+      "target": {
+        "architecture": "aarch64",
+        "os": "Linux",
+        "python": "3.13.5",
+        "sqlite": "3.46.1"
+      }
+    },
+    "owner_receipts": 24,
+    "private_member_ids_found_in_coordinator_store": 0,
+    "profiles": 4,
+    "regression_per_host": 107,
+    "regression_total": 321,
+    "terminal_sqlite_stores_checked": 3,
+    "transfers": 12,
+    "tunnel_interruptions": 2,
+    "units_consumed": 24,
+    "units_exported": 24
+  }
+}

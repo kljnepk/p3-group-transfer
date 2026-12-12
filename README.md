@@ -1,41 +1,46 @@
 # P3 Group Transfer
 
-P3 moves simulated loads between independently running models of a material-handling system. A sorter chooses its own exit and a buffer chooses its own entry. The coordinator selects compatible groups and sets the batch size. Each model keeps its own port identifiers.
+P3 coordinates transfers of representations of loads, process events and technical states between independently running emulation models. Each model retains its own local interface identifiers and chooses its own execution members. The coordinator selects compatible groups and derives a scalar batch limit from both groups' current state. Every cross-group pair must be admissible, and the accepted groups must permit at least two distinct pairs. A unique member-to-member assignment is not required.
 
-## Run the sorter example
+## Install and reproduce
 
-From the repository root, use Python 3.12 or 3.13. The simulation uses the standard library.
+Use CPython 3.12 or 3.13 on Linux/macOS, with SQLite, `venv` and `ensurepip`. On Debian/Ubuntu-derived systems the matching `python3-venv` package may be needed. No third-party runtime dependencies. Obtain the wheel from the corresponding release assets, verify its published SHA-256, and install into a fresh environment:
 
 ```sh
-python3 -B demo.py --scenario cycle
+python3.12 -m venv ./p3-env
+./p3-env/bin/python -m pip install --no-index --no-deps ./p3_group_transfer-1.0.0-py3-none-any.whl
+./p3-env/bin/p3 --version
+./p3-env/bin/p3 demo
+./p3-env/bin/p3 demo --scenario cycle
+./p3-env/bin/p3 compare
+./p3-env/bin/p3 verify
 ```
 
-Two exits, S2 and S3, can both feed entry T3. Either local choice works. The run transfers four units and reports the selected ports and the full compatibility matrix. [Recorded result](evidence/cycle.json)
+To build from the matching source tree, run `mkdir dist` (use a fresh directory), then `python3.12 -B build_wheel.py --source . --output dist`. The builder uses a pinned allowlist, fixed ZIP metadata and uncompressed ZIP entries; it refuses changed reference files or an existing output. See [release validation and scope](docs/release-validation.md). `p3 path` locates the installed reference; do not write stores or configuration into it.
+
+## Use your own models
+
+- [Independent node setup and SSH forwarding](docs/independent-nodes.md): source, target and coordinator, private stores and distinct credentials.
+- [Owner integration contract](docs/owner-integration.md): replenish source inventory, plan and transfer, read and consume delivered representations, replay receipts.
+- [Offline snapshots](docs/offline-snapshots.md): inspect consistent backups of stopped individual nodes; never activate an old store independently.
+- [Method and comparison](docs/method.md) and [implementation coverage](docs/coverage.md).
+
+## Examples and evidence
+
+The filing example delivers seven pallets, refuses a stale-generation request after a capacity change, then delivers two more. Replaying a committed transaction returns its saved receipt. The sorter example transfers four units without centrally assigning concrete endpoints.
 
 ![Three sorter exits by three buffer entries. The selected group contains S2 and S3 paired with T3. Both pairs are compatible. Four units are transferred.](figures/cycle.png)
 
-## What happens on a retry?
+In the 256 two-by-two layouts, P3 and exhaustive group search both admitted 143 layouts and planned 600 units in total. Central matching admitted 207 and planned 852; P3 is not a globally optimal matching algorithm. The wider counterexample remains documented. The purpose is independent local choice under a certified group relation, not universal throughput superiority.
 
-Run `python3 -B demo.py`. Seven pallets arrive. After the receiver loses capacity, it rejects the old plan and accepts two more pallets under a new plan. Retrying the original request returns its saved receipt. The receiver finishes with nine distinct pallets. [Transaction record](evidence/example.json)
+The RC2 runtime and tests passed 107 checks after independent installation on each of three physical hosts (macOS x86-64, Linux x86-64, Linux ARM64). A controlled three-host workload completed 12 transfers, 24 representations and three process-kill recoveries. See [aggregate evidence](evidence/v1-rc2-acceptance.json) and [validation boundaries](docs/release-validation.md). Earlier experiments remain historical evidence for the earlier implementation, not performance claims for every installation.
 
-## How does group selection compare?
+## Scope
 
-P3 and exhaustive group search chose the same batch size on all 256 two-by-two layouts. Both admitted transfers in 143 layouts. A central planner that can assign individual pairs admitted transfers in 207. On a wider layout P3 transferred four units where exhaustive search admitted six. [Comparison and limits](docs/method.md)
+Research/reference software for cooperative, authenticated models, one source, one target and one coordinator. Use fresh stores, loopback-only RPC and authenticated SSH forwarding. No general active rollback, migration from historical stores, hostile-peer tolerance, arbitrary multi-party orchestration, real-time guarantees or exactly-once physical actuation. The coordinator does not need a member-to-member addressing table; it can receive payloads, and this is not a payload secrecy or anonymity guarantee.
 
-Run `python3 -B verify.py` to check the reference implementation. [Implementation and tests for claims 1–12](docs/coverage.md)
+## Provenance and collaboration
 
-## Physical multi-host validation
+Piotr Wyszyński filed Polish patent application P.457188 on 1 October 2026 for group-based transfer between distributed emulation models. This is a technical implementation of one scalar embodiment, not a claim of patent grant or validity. [Citation metadata](CITATION.cff).
 
-A controlled two-computer experiment preserved the transferred loads through an SSH tunnel outage, target restart and coordinator restart. [Experiment protocol, results and limits](docs/multihost-validation.md)
-
-## Provenance
-
-Piotr Wyszyński filed Polish patent application P.457188 on 1 October 2026 for group-based transfer between distributed emulation models. [Citation](CITATION.cff)
-
-## License
-
-[PolyForm Noncommercial 1.0.0](LICENSE). Commercial use outside these terms requires a separate agreement.
-
-## Contact
-
-If you’d like to collaborate on P3, [open an issue in this repository](https://github.com/kljnepk/p3-group-transfer/issues/new).
+[PolyForm Noncommercial 1.0.0](LICENSE); see the [notice](NOTICE). Commercial use outside these terms requires a separate agreement. For research collaboration, reproducibility questions or commercial licensing inquiries, [open an issue](https://github.com/kljnepk/p3-group-transfer/issues/new). Do not post confidential data or credentials in a public issue.
