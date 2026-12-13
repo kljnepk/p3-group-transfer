@@ -6,7 +6,7 @@ P3 enables independently operating emulation models to coordinate transfers even
 
 Developed by **Piotr Wyszyński** · [ORCID](https://orcid.org/0009-0002-5311-5488) · Polish patent application **P.457188**, filed 1 October 2026.
 
-**[Download v1.0.0 (source ZIP)](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/p3-group-transfer-1.0.0-source.zip)** · **[Python installer (wheel)](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/p3_group_transfer-1.0.0-py3-none-any.whl)** · [SHA-256 checksums](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/SHA256SUMS.txt) · [Release notes](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0)
+**[Download v1.0.0 (source ZIP)](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/p3-group-transfer-1.0.0-source.zip)** · **[Python installer (wheel)](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/p3_group_transfer-1.0.0-py3-none-any.whl)** · [SHA-256 checksums](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/SHA256SUMS.txt) · **[Zenodo / Cite this software](https://doi.org/10.5281/zenodo.25140237)** · [Release notes](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0)
 
 [How it works](#how-p3-works) · [Quick start](#quick-start) · [Validation](#what-has-been-validated) · [Research and commercial collaboration](#research-and-commercial-collaboration)
 
@@ -123,6 +123,6 @@ The source is publicly available under [PolyForm Noncommercial 1.0.0](../LICENSE
 
 ## Version and citation
 
-Cite **Piotr Wyszyński, P3 Group Transfer, v1.0.0 (2026)**, using the [citation file](../CITATION.cff) and [versioned release](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0). No DOI is asserted for this release.
+Wyszyński, P. (2026). *P3 Group Transfer* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25140237](https://doi.org/10.5281/zenodo.25140237)
 
 This repository landing page is maintained separately from the immutable release artifacts. The original root README and versioned source files remain available for exact reproduction.
