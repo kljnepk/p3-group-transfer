@@ -109,7 +109,9 @@ P3 is an independently developed research technology. Its author welcomes indepe
 - **Engineering and R&D teams:** describe the application at a non-confidential level, including the kinds of models and the coordination problem.
 - **Commercial partners:** contact the author to discuss evaluation, pilot integration or a separate licensing agreement before commercial use outside the public license.
 
-For initial contact, [open a public issue requesting a private conversation](https://github.com/kljnepk/p3-group-transfer/issues/new). Do not include proprietary models, confidential business plans, unpublished inventions, credentials or sensitive data in a public issue. Public issues also support technical questions and reproducibility reports.
+**Direct contact for research and commercial collaboration:** [kolejnaepoka@proton.me](mailto:kolejnaepoka@proton.me).
+
+Please keep initial inquiries non-confidential; agree on appropriate confidentiality arrangements before exchanging proprietary models, unpublished inventions or confidential business information. For public technical questions and reproducibility reports, [open a GitHub issue](https://github.com/kljnepk/p3-group-transfer/issues/new). Never post confidential data or credentials in a public issue.
 
 **Author:** Piotr Wyszyński · [ORCID profile](https://orcid.org/0009-0002-5311-5488) · [Citation metadata](../CITATION.cff).
 
