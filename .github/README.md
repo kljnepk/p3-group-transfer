@@ -107,7 +107,7 @@ P3 is an independently developed research technology. Its author welcomes indepe
 
 - **Researchers:** propose a reproducible question, comparison, or independent replication.
 - **Engineering and R&D teams:** describe the application at a non-confidential level, including the kinds of models and the coordination problem.
-- **Commercial partners:** contact the author to discuss evaluation, pilot integration or a separate licensing agreement before commercial use outside the public license.
+- **Commercial partners:** contact the author to negotiate a paid license before commercial evaluation, pilot integration or deployment of the current code.
 
 **Direct contact for research and commercial collaboration:** [kolejnaepoka@proton.me](mailto:kolejnaepoka@proton.me).
 
@@ -119,7 +119,9 @@ Please keep initial inquiries non-confidential; agree on appropriate confidentia
 
 Polish patent application P.457188 was filed on 1 October 2026. A filing is not a grant or a determination of validity or scope. The released software is a reference implementation of one scalar embodiment.
 
-The source is publicly available under [PolyForm Noncommercial 1.0.0](../LICENSE), subject to its terms, including its patent-license provisions. Commercial use outside those terms requires a separate agreement. [Copyright notice](../NOTICE).
+The code in this checkout is free for noncommercial use under the [software license](../LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights. [Copyright notice](../NOTICE)
+
+The [v1.0.0 release](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0), including the [Zenodo deposit](https://doi.org/10.5281/zenodo.25140237), retains its original [PolyForm Noncommercial 1.0.0 license](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE). Earlier distributions retain their original terms.
 
 ## Version and citation
 

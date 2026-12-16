@@ -16,7 +16,7 @@ python3.12 -m venv ./p3-env
 ./p3-env/bin/p3 verify
 ```
 
-To build from the matching source tree, run `mkdir dist` (use a fresh directory), then `python3.12 -B build_wheel.py --source . --output dist`. The builder uses a pinned allowlist, fixed ZIP metadata and uncompressed ZIP entries; it refuses changed reference files or an existing output. See [release validation and scope](docs/release-validation.md). `p3 path` locates the installed reference; do not write stores or configuration into it.
+To reproduce the archived wheel, use the [v1.0.0 source tree](https://github.com/kljnepk/p3-group-transfer/tree/v1.0.0). The builder checks the exact files from that release, including its original license. From that tree, run `mkdir dist` (use a fresh directory), then `python3.12 -B build_wheel.py --source . --output dist`. The builder uses a pinned allowlist, fixed ZIP metadata and uncompressed ZIP entries; it refuses changed reference files or an existing output. See [release validation and scope](docs/release-validation.md). `p3 path` locates the installed reference; do not write stores or configuration into it.
 
 ## Use your own models
 
@@ -43,4 +43,8 @@ Research/reference software for cooperative, authenticated models, one source, o
 
 Piotr Wyszyński filed Polish patent application P.457188 on 1 October 2026 for group-based transfer between distributed emulation models. This is a technical implementation of one scalar embodiment, not a claim of patent grant or validity. [Citation metadata](CITATION.cff).
 
-[PolyForm Noncommercial 1.0.0](LICENSE); see the [notice](NOTICE). Commercial use outside these terms requires a separate agreement. For research collaboration, reproducibility questions or commercial licensing inquiries, [open an issue](https://github.com/kljnepk/p3-group-transfer/issues/new). Do not post confidential data or credentials in a public issue.
+The code in this checkout is free for noncommercial use under the [software license](LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights. [Copyright notice](NOTICE)
+
+The [v1.0.0 release](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0), including the [Zenodo deposit](https://doi.org/10.5281/zenodo.25140237), retains its original [PolyForm Noncommercial 1.0.0 license](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE). Earlier distributions retain their original terms.
+
+For research collaboration, reproducibility questions or commercial licensing inquiries, [open an issue](https://github.com/kljnepk/p3-group-transfer/issues/new). Do not post confidential data or credentials in a public issue.
