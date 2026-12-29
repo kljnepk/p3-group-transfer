@@ -1,12 +1,14 @@
 # P3 Group Transfer
 
-**Group-based coordination of distributed models — without a required one-to-one mapping between their execution elements.**
+Two simulation models agree on a transfer. Each model then chooses its own local ports. How can the coordinator approve the transfer without assigning a specific pair?
 
-P3 enables independently operating emulation models to coordinate transfers even when the correspondence between their local interfaces is not unique. Instead of prescribing individual source–target pairs, P3 establishes a compatible group relation and derives an execution parameter from both groups' current technical state. Each model retains control over its own local selection and reservation.
+P3 checks that every possible pairing across two groups is compatible. It sets a batch limit from demand, stock and receiving capacity. Each model chooses and reserves its own ports within those groups.
 
 Developed by **Piotr Wyszyński** · [ORCID](https://orcid.org/0009-0002-5311-5488) · Polish patent application **P.457188**, filed 1 October 2026.
 
 **[Download v1.0.0 (source ZIP)](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/p3-group-transfer-1.0.0-source.zip)** · **[Python installer (wheel)](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/p3_group_transfer-1.0.0-py3-none-any.whl)** · [SHA-256 checksums](https://github.com/kljnepk/p3-group-transfer/releases/download/v1.0.0/SHA256SUMS.txt) · **[Zenodo / Cite this software](https://doi.org/10.5281/zenodo.25140237)** · [Release notes](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0)
+
+**Before you download** · The v1.0.0 ZIP, wheel and Zenodo archive use [PolyForm Noncommercial 1.0.0](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE). The [license for this checkout](../LICENSE) differs, including its patent terms. Check the license supplied with the copy you use.
 
 [How it works](#how-p3-works) · [Quick start](#quick-start) · [Validation](#what-has-been-validated) · [Research and commercial collaboration](#research-and-commercial-collaboration)
 
@@ -75,7 +77,9 @@ To run directly from source, extract the versioned source ZIP and follow its [fr
 
 The final 1.0.0 wheel retains the RC2 Python runtime and tests byte-for-byte. The three-host and recovery experiments were executed with RC2, not repeated as separate physical 1.0.0 experiments. Final 1.0.0 installation and regression were verified on macOS before publication.
 
-In the 256-layout experiment, P3 and exhaustive group search admitted 143 layouts and planned 600 units, while central matching admitted 207 and planned 852. A wider counterexample also establishes that the bounded P3 selector is not always optimal. These experiments characterize trade-offs; they do not establish throughput superiority.
+In the [256 two-by-two layouts](../evidence/selection.json), P3 and exhaustive group search both admitted 143 layouts and planned 600 units. Restricting P3 to a single shared label yielded 554 units. Allowing different labels across compatible pairs increased the batch in 20 layouts and left it unchanged in 236.
+
+Central matching can choose individual pairs. It admitted 207 layouts and planned 852 units. A [larger example](../docs/method.md) also shows where the bounded P3 selector falls short of exhaustive group search. These numbers measure the first planned batch. The experiment did not measure throughput.
 
 [Aggregate validation evidence](../evidence/v1-rc2-acceptance.json) · [Experiment protocols and limitations](../docs/release-validation.md) · [Final release record](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0)
 
@@ -103,15 +107,13 @@ P3 currently implements one source, one target and one coordinator, four represe
 
 ## Research and commercial collaboration
 
-P3 is an independently developed research technology. Its author welcomes independent evaluation, scientific collaboration, comparative experiments, integration feasibility studies and discussions of commercial licensing.
+For a first conversation, describe the two models, who selects the ports and what changes when a port becomes unavailable.
 
-- **Researchers:** propose a reproducible question, comparison, or independent replication.
-- **Engineering and R&D teams:** describe the application at a non-confidential level, including the kinds of models and the coordination problem.
-- **Commercial partners:** contact the author to negotiate a paid license before commercial evaluation, pilot integration or deployment of the current code.
+For a commercial evaluation, pilot or deployment outside the supplied terms, agree on a paid license with the author before using the software.
 
 **Direct contact for research and commercial collaboration:** [kolejnaepoka@proton.me](mailto:kolejnaepoka@proton.me).
 
-Please keep initial inquiries non-confidential; agree on appropriate confidentiality arrangements before exchanging proprietary models, unpublished inventions or confidential business information. For public technical questions and reproducibility reports, [open a GitHub issue](https://github.com/kljnepk/p3-group-transfer/issues/new). Never post confidential data or credentials in a public issue.
+Please send only non-confidential information at first. Agree on confidentiality before exchanging proprietary models or unpublished results. Use [GitHub issues](https://github.com/kljnepk/p3-group-transfer/issues/new) for public technical questions and reproducibility reports.
 
 **Author:** Piotr Wyszyński · [ORCID profile](https://orcid.org/0009-0002-5311-5488) · [Citation metadata](../CITATION.cff).
 
@@ -121,10 +123,10 @@ Polish patent application P.457188 was filed on 1 October 2026. A filing is not 
 
 The code in this checkout is free for noncommercial use under the [software license](../LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights. [Copyright notice](../NOTICE)
 
-The [v1.0.0 release](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0), including the [Zenodo deposit](https://doi.org/10.5281/zenodo.25140237), retains its original [PolyForm Noncommercial 1.0.0 license](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE). Earlier distributions retain their original terms.
+The archived releases [v1.0.0](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE) and [v0.1.0](https://github.com/kljnepk/p3-group-transfer/blob/v0.1.0/LICENSE) retain PolyForm Noncommercial 1.0.0, including its patent provisions. The [Zenodo deposit](https://doi.org/10.5281/zenodo.25140237) corresponds to v1.0.0.
 
 ## Version and citation
 
 Wyszyński, P. (2026). *P3 Group Transfer* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25140237](https://doi.org/10.5281/zenodo.25140237)
 
-This repository landing page is maintained separately from the immutable release artifacts. The original root README and versioned source files remain available for exact reproduction.
+For reproducibility, cite the release you ran or record the exact Git commit of your checkout.

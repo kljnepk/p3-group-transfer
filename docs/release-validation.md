@@ -1,6 +1,6 @@
 # Release validation and operational boundaries
 
-The tested package was `1.0.0rc2`, SHA-256 `ab4e0493b6a1fe4d5f5060b5d78d1bd5e9af8fb05a704f683814da22c7e3fd33`. The proposed 1.0.0 package retains every RC2 Python runtime and test file byte-for-byte; packaging metadata, documentation and the public evidence summary change. The final package needs its own build/install verification. Do not describe the RC2 physical experiment as a separately executed 1.0.0 run.
+The tested package was `1.0.0rc2`, SHA-256 `ab4e0493b6a1fe4d5f5060b5d78d1bd5e9af8fb05a704f683814da22c7e3fd33`. The [final v1.0.0 release](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0) retains the RC2 Python runtime and tests byte for byte. Installation tests on macOS passed all 107 checks on each of Python 3.12 and 3.13. The physical three-host and recovery experiments below used RC2.
 
 | Environment | Python | SQLite | RC2 installed tests |
 | --- | --- | --- | --- |
