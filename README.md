@@ -4,6 +4,8 @@ P3 coordinates transfers of representations of loads, process events and technic
 
 ## Install and reproduce
 
+The wheel below is part of [v1.0.0](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0). It ships under [PolyForm Noncommercial 1.0.0](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE). The [license in this checkout](LICENSE) has different patent terms.
+
 Use CPython 3.12 or 3.13 on Linux/macOS, with SQLite, `venv` and `ensurepip`. On Debian/Ubuntu-derived systems the matching `python3-venv` package may be needed. No third-party runtime dependencies. Obtain the wheel from the corresponding release assets, verify its published SHA-256, and install into a fresh environment:
 
 ```sh
@@ -47,4 +49,4 @@ The code in this checkout is free for noncommercial use under the [software lice
 
 The [v1.0.0 release](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0), including the [Zenodo deposit](https://doi.org/10.5281/zenodo.25140237), retains its original [PolyForm Noncommercial 1.0.0 license](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE). Earlier distributions retain their original terms.
 
-For research collaboration, reproducibility questions or commercial licensing inquiries, [open an issue](https://github.com/kljnepk/p3-group-transfer/issues/new). Do not post confidential data or credentials in a public issue.
+For research or licensing inquiries, email [kolejnaepoka@proton.me](mailto:kolejnaepoka@proton.me) with a non-confidential description of the models. Use [issues](https://github.com/kljnepk/p3-group-transfer/issues/new) for public technical questions.
