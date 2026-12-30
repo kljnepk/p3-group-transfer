@@ -1,8 +1,10 @@
 # P3 Group Transfer
 
-Two simulation models agree on a transfer. Each model then chooses its own local ports. How can the coordinator approve the transfer without assigning a specific pair?
+A simulated sorter has seven units to send to a buffer. Two exits, S2 and S3, can both feed entry T3. P3 approves a batch of **four units**. The sorter decides how to use its two exits. The coordinator never has to assign an exit to each unit.
 
-P3 checks that every possible pairing across two groups is compatible. It sets a batch limit from demand, stock and receiving capacity. Each model chooses and reserves its own ports within those groups.
+[See the recorded transfer](../evidence/cycle.json) or run `./p3-env/bin/p3 demo --scenario cycle` after installation.
+
+![The selected group connects sorter exits S2 and S3 to buffer entry T3. Four units move.](../figures/cycle.png)
 
 Developed by **Piotr Wyszyński** · [ORCID](https://orcid.org/0009-0002-5311-5488) · Polish patent application **P.457188**, filed 1 October 2026.
 
@@ -12,40 +14,19 @@ Developed by **Piotr Wyszyński** · [ORCID](https://orcid.org/0009-0002-5311-54
 
 [How it works](#how-p3-works) · [Quick start](#quick-start) · [Validation](#what-has-been-validated) · [Research and commercial collaboration](#research-and-commercial-collaboration)
 
-## The problem
-
-Independently designed models may use different local interface identifiers and admit several technically valid ways of transferring a load, a process event or a technical-state representation. A coordinator using explicit endpoint assignments must resolve a particular correspondence before execution.
-
-P3 addresses a different coordination objective: **can a transfer be authorized at group level so that each model can independently choose its local execution elements?** The reference implementation answers this question for its supported compatibility model and cooperative execution protocol.
-
 ## How P3 works
 
-```mermaid
-flowchart LR
-    S["Source model<br/>local group and available stock"]
-    C["P3 coordinator<br/>compatible group relation<br/>execution limit q"]
-    T["Target model<br/>local group and available capacity"]
-    S -->|"group offer"| C
-    T -->|"group offer"| C
-    C -->|"source group and q"| S
-    C -->|"target group and q"| T
-    S --> SL["Source chooses and reserves<br/>its own local elements"]
-    T --> TL["Target chooses and reserves<br/>its own local elements"]
-```
+Each model knows its own ports. The coordinator checks the groups. Every exit in the sending group must work with every entry in the receiving group, and there must be at least two possible pairs. That lets each model choose locally.
 
-*Planning and local selection; payload delivery and recovery are handled by the execution protocol, not depicted in this diagram.*
+The batch cannot exceed the request, the available stock or the free space at the receiving end. Each model reserves its own ports. If the reply is lost after delivery, the receiver can return the receipt it already saved.
 
-For source group S and target group T, their Cartesian product must be contained in the admissibility relation: every cross-group pair must be compatible. At least two distinct pairs must be possible. For example, two eligible source elements and two compatible target elements permit four different pair choices; P3 does not require the coordinator to select one of those four pairs.
-
-The scalar execution limit in v1.0.0 is constrained by demand, available source stock and target capacity. Local reservations, revision checks, durable transaction receipts and recovery support execution without a central member-to-member addressing table.
-
-This is not a claim that group compatibility itself is a new graph-theoretic concept, that all coordination problems can be solved this way, or that P3 universally outperforms central matching. The technical focus is coordination with independent local choice under a safe group relation.
+This freedom has a cost. A coordinator that assigns individual pairs can sometimes move more in the first batch. [See the comparison across 256 layouts](#what-has-been-validated).
 
 [Technical method and comparisons](../docs/method.md) · [Implementation coverage](../docs/coverage.md)
 
 ## Quick start
 
-The reference package is available for CPython 3.12 and 3.13 on Linux/macOS, with SQLite, venv and ensurepip. No third-party runtime dependencies. Download the wheel and checksums from the release above to the same directory. Verify the wheel against the published SHA-256 value:
+The reference package is available for CPython 3.12 and 3.13 on Linux/macOS, with SQLite, venv and ensurepip. No third-party runtime dependencies. Download the wheel and checksums from the release above to the same directory. Check the wheel against the published SHA-256 value before installing it.
 
 ```sh
 shasum -a 256 p3_group_transfer-1.0.0-py3-none-any.whl
@@ -57,25 +38,26 @@ On Linux, use `sha256sum p3_group_transfer-1.0.0-py3-none-any.whl` if `shasum` i
 python3.12 -m venv ./p3-env
 ./p3-env/bin/python -m pip install --no-index --no-deps ./p3_group_transfer-1.0.0-py3-none-any.whl
 ./p3-env/bin/p3 --version
-./p3-env/bin/p3 demo
+./p3-env/bin/p3 demo --scenario cycle
+./p3-env/bin/p3 compare
 ./p3-env/bin/p3 verify
 ```
 
 Use python3.13 instead if that is your installed supported interpreter. On Debian/Ubuntu-derived Linux, the matching python3-venv package may be required.
 
-To run directly from source, extract the versioned source ZIP and follow its [frozen v1.0.0 README](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/README.md). For exact reproduction, use the release tag or archive, not an arbitrary future revision of main.
+To reproduce v1.0.0 from source, extract the release ZIP and follow the [instructions for that release](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/README.md).
 
 ## What has been validated
 
 | Result | Scope |
 | --- | --- |
 | 107/107 tests | Installed final 1.0.0 on macOS, separately on Python 3.12 and 3.13 |
-| 321/321 tests | RC2 installed on three physical hosts: macOS x86-64, Linux x86-64 and Linux ARM64 |
+| 321/321 tests | RC2 installed on three physical hosts (macOS x86-64, Linux x86-64 and Linux ARM64) |
 | 18/18 recovery cases | Controlled single-host process termination and recovery, across two interpreters |
-| 12 transfers / 24 units | Three-host RC2 experiment with three controlled process-kill recoveries; zero active duplicates in audited final stores |
+| 12 transfers / 24 units | Three-host RC2 experiment with three forced stops and recoveries. Final stores had zero active duplicates. |
 | 256 layouts | Reproducible selection experiment, including comparisons with exhaustive group search and central matching |
 
-The final 1.0.0 wheel retains the RC2 Python runtime and tests byte-for-byte. The three-host and recovery experiments were executed with RC2, not repeated as separate physical 1.0.0 experiments. Final 1.0.0 installation and regression were verified on macOS before publication.
+The Python runtime and tests in the final 1.0.0 wheel are byte-for-byte identical to RC2. The three-host and recovery results come from RC2. The final release was installed and tested separately on macOS only.
 
 In the [256 two-by-two layouts](../evidence/selection.json), P3 and exhaustive group search both admitted 143 layouts and planned 600 units. Restricting P3 to a single shared label yielded 554 units. Allowing different labels across compatible pairs increased the batch in 20 layouts and left it unchanged in 236.
 
@@ -83,35 +65,28 @@ Central matching can choose individual pairs. It admitted 207 layouts and planne
 
 [Aggregate validation evidence](../evidence/v1-rc2-acceptance.json) · [Experiment protocols and limitations](../docs/release-validation.md) · [Final release record](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0)
 
-## Research and application directions
+## Scope of the simulation
 
-The following are candidate research directions, not validated industrial deployments:
+This is a research implementation. The tests use one source model, one target model and one coordinator. I have not deployed P3 commercially.
 
-- **Distributed simulation and co-simulation:** determine when group-level agreements reduce the need for explicit interface correspondence.
-- **Digital twins and independently developed models:** investigate how local autonomy affects integration and reconfiguration.
-- **Material-flow and industrial interoperability:** evaluate group-based transfer in alternative routing, buffering and handoff scenarios.
-- **Distributed coordination research:** compare local choice, admissibility, information disclosure and execution efficiency with alternative coordination methods.
-
-P3 currently implements one source, one target and one coordinator, four representation profiles, cooperative authenticated peers and a scalar execution parameter. It is not a general-purpose simulation platform, safety-certified industrial controller, arbitrary multi-party orchestrator or payload-confidentiality protocol. Physical-actuator atomicity, hostile-peer tolerance, general database migration and automatic active rollback are outside this release.
+The models cooperate and authenticate each other. The coordinator can see payloads. Version 1.0.0 supports four representation profiles and one quantity per transfer. It offers no guarantees for physical actuators, hostile participants or real-time control. It does not automate live rollback or general database migration.
 
 ## Integration and documentation
 
 | Start here | Content |
 | --- | --- |
 | [Independent nodes](../docs/independent-nodes.md) | Separate services, local stores and SSH forwarding |
-| [Owner integration](../docs/owner-integration.md) | Supply, transfer, read and consume representations; durable receipts |
-| [Offline snapshots](../docs/offline-snapshots.md) | Stopped-node backups and verification; no automatic active restoration |
+| [Owner integration](../docs/owner-integration.md) | Supply and transfer data, read receipts and consume deliveries |
+| [Offline snapshots](../docs/offline-snapshots.md) | Verify backups of stopped nodes. Automatic live restoration is unsupported. |
 | [Method](../docs/method.md) | Group selection, baseline comparison and counterexamples |
 | [Release validation](../docs/release-validation.md) | RC2 experimental record, recovery and operational boundaries |
 | [v1.0.0 source and release](https://github.com/kljnepk/p3-group-transfer/releases/tag/v1.0.0) | Frozen software, build procedure and reproducibility |
 
 ## Research and commercial collaboration
 
-For a first conversation, describe the two models, who selects the ports and what changes when a port becomes unavailable.
+If you have two models that exchange loads, I’d like to know who chooses the ports today and what happens when one becomes unavailable. We can compare the first batch under your current rules with the batch P3 allows.
 
-For a commercial evaluation, pilot or deployment outside the supplied terms, agree on a paid license with the author before using the software.
-
-**Direct contact for research and commercial collaboration:** [kolejnaepoka@proton.me](mailto:kolejnaepoka@proton.me).
+Email [kolejnaepoka@proton.me](mailto:kolejnaepoka@proton.me). For a commercial evaluation, pilot or deployment outside the supplied terms, agree on a paid license with the author before using the software.
 
 Please send only non-confidential information at first. Agree on confidentiality before exchanging proprietary models or unpublished results. Use [GitHub issues](https://github.com/kljnepk/p3-group-transfer/issues/new) for public technical questions and reproducibility reports.
 
@@ -126,6 +101,8 @@ The code in this checkout is free for noncommercial use under the [software lice
 The archived releases [v1.0.0](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE) and [v0.1.0](https://github.com/kljnepk/p3-group-transfer/blob/v0.1.0/LICENSE) retain PolyForm Noncommercial 1.0.0, including its patent provisions. The [Zenodo deposit](https://doi.org/10.5281/zenodo.25140237) corresponds to v1.0.0.
 
 ## Version and citation
+
+For the archived release only, use the following citation.
 
 Wyszyński, P. (2026). *P3 Group Transfer* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25140237](https://doi.org/10.5281/zenodo.25140237)
 
