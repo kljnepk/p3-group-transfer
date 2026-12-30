@@ -4,7 +4,7 @@ P3 lets two simulation models agree on a transfer while each model chooses its o
 
 The coordinator checks that every exit in one group works with every entry in the other. The groups must allow at least two different pairs. The smallest of the requested amount, available stock and receiving capacity sets the batch limit. Each model keeps its own port identifiers.
 
-The examples cover simulated loads, process events and technical states. I have not yet deployed P3 commercially.
+The examples cover simulated loads, process events and technical states. I have not yet deployed P3 commercially. [Compare P3 with your current rule for choosing ports](.github/README.md#research-and-commercial-collaboration).
 
 ## Install and reproduce
 

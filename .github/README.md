@@ -12,7 +12,7 @@ Developed by **Piotr Wyszyński** · [ORCID](https://orcid.org/0009-0002-5311-54
 
 **Before you download** · The v1.0.0 ZIP, wheel and Zenodo archive use [PolyForm Noncommercial 1.0.0](https://github.com/kljnepk/p3-group-transfer/blob/v1.0.0/LICENSE). The [license for this checkout](../LICENSE) differs, including its patent terms. Check the license supplied with the copy you use.
 
-[How it works](#how-p3-works) · [Quick start](#quick-start) · [Validation](#what-has-been-validated) · [Research and commercial collaboration](#research-and-commercial-collaboration)
+[How it works](#how-p3-works) · [Quick start](#quick-start) · [Validation](#what-has-been-validated) · [Compare first batches with your own models](#research-and-commercial-collaboration)
 
 ## How P3 works
 
@@ -84,11 +84,13 @@ The models cooperate and authenticate each other. The coordinator can see payloa
 
 ## Research and commercial collaboration
 
-If you have two models that exchange loads, I’d like to know who chooses the ports today and what happens when one becomes unavailable. We can compare the first batch under your current rules with the batch P3 allows.
+Can each model choose its own ports and still meet your minimum batch size? [Email me](mailto:kolejnaepoka@proton.me) a short description of your two models, who chooses the ports today and the smallest useful first batch. A sketch with made-up labels and quantities is enough.
 
-Email [kolejnaepoka@proton.me](mailto:kolejnaepoka@proton.me). For a commercial evaluation, pilot or deployment outside the supplied terms, agree on a paid license with the author before using the software.
+We can compare P3 with your current rule in a [local simulation](../docs/independent-nodes.md#one-host-setup). Both start with the same demand, stock, receiving capacity and compatible port pairs. We’ll repeat the comparison with one receiving port unavailable. For each case, I’ll report who selects the ports, the first planned quantity and the reason for any refusal. Throughput would require a separate test.
 
-Please send only non-confidential information at first. Agree on confidentiality before exchanging proprietary models or unpublished results. Use [GitHub issues](https://github.com/kljnepk/p3-group-transfer/issues/new) for public technical questions and reproducibility reports.
+For a commercial evaluation, pilot or deployment outside the supplied terms, agree on a paid license with the author before using the software.
+
+Please keep the first message non-confidential. We can agree on confidentiality before exchanging proprietary models or unpublished results. Use [GitHub issues](https://github.com/kljnepk/p3-group-transfer/issues/new) for public technical questions and reproducibility reports.
 
 **Author:** Piotr Wyszyński · [ORCID profile](https://orcid.org/0009-0002-5311-5488) · [Citation metadata](../CITATION.cff).
 
