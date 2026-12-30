@@ -1,6 +1,10 @@
 # P3 Group Transfer
 
-P3 coordinates transfers of representations of loads, process events and technical states between independently running emulation models. Each model retains its own local interface identifiers and chooses its own execution members. The coordinator selects compatible groups and derives a scalar batch limit from both groups' current state. Every cross-group pair must be admissible, and the accepted groups must permit at least two distinct pairs. A unique member-to-member assignment is not required.
+P3 lets two simulation models agree on a transfer while each model chooses its own ports. In the [sorter example](evidence/cycle.json), the request is for seven units. The sorter and buffer transfer four through a group of two compatible exits and one entry.
+
+The coordinator checks that every exit in one group works with every entry in the other. The groups must allow at least two different pairs. The smallest of the requested amount, available stock and receiving capacity sets the batch limit. Each model keeps its own port identifiers.
+
+The examples cover simulated loads, process events and technical states. I have not yet deployed P3 commercially.
 
 ## Install and reproduce
 
@@ -33,7 +37,7 @@ The filing example delivers seven pallets, refuses a stale-generation request af
 
 ![Three sorter exits by three buffer entries. The selected group contains S2 and S3 paired with T3. Both pairs are compatible. Four units are transferred.](figures/cycle.png)
 
-In the 256 two-by-two layouts, P3 and exhaustive group search both admitted 143 layouts and planned 600 units in total. Central matching admitted 207 and planned 852; P3 is not a globally optimal matching algorithm. The wider counterexample remains documented. The purpose is independent local choice under a certified group relation, not universal throughput superiority.
+In [256 two-by-two layouts](evidence/selection.json), P3 and exhaustive group search both admitted 143 layouts and planned 600 units in total. Central matching assigned individual pairs, admitted 207 layouts and planned 852 units. These figures measure the first planned batch. The [wider example](docs/method.md) shows where P3 also falls short of exhaustive group search.
 
 The RC2 runtime and tests passed 107 checks after independent installation on each of three physical hosts (macOS x86-64, Linux x86-64, Linux ARM64). A controlled three-host workload completed 12 transfers, 24 representations and three process-kill recoveries. See [aggregate evidence](evidence/v1-rc2-acceptance.json) and [validation boundaries](docs/release-validation.md). Earlier experiments remain historical evidence for the earlier implementation, not performance claims for every installation.
 

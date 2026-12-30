@@ -1,12 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this implementation in your research, please cite the software. For archived releases, use the citation and license shipped with that release."
+message: "Cite the commit you ran. For a release, use the citation and license in its archive."
 title: "P3 Group Transfer"
 type: software
 authors:
   - family-names: "Wyszyński"
     given-names: "Piotr"
     orcid: "https://orcid.org/0009-0002-5311-5488"
-version: "1.0.0"
 repository-code: "https://github.com/kljnepk/p3-group-transfer"
 license-url: "https://github.com/kljnepk/p3-group-transfer/blob/main/LICENSE"
 keywords:
